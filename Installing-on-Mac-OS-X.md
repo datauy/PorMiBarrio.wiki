@@ -4,6 +4,7 @@ Here are the steps I have taken recently to install FixMyStreet on Lion (with Ma
     git clone fixmystreet
     cd fixmystreet
     # Start up local lib environment for FixMyStreet
+    port install p5-list-moreutils OR brew install ???
     eval `./setenv.pl`
     # Install some things using port/brew
     port install gettext p5.12-perlmagick OR brew install gettext imagemagick
@@ -19,6 +20,7 @@ Here are the steps I have taken recently to install FixMyStreet on Lion (with Ma
     # After module-manage.pl setup finishes, trying to run the Catalyst dev server gives errors about the following modules that then need to be installed
     cpanm Error Cache::Memcached Regexp::Common XML::Simple FCGI Digest::SHA1 XML::RSS Statistics::Distributions Image::Size
     # Optional, stops error on dev server starting about falling back to different library 
+    port install gmp OR brew install ???
     cpanm Math::BigInt::GMP
     # Geography::NationalGrid is no longer on CPAN
     cpanm http://backpan.perl.org/authors/id/P/PK/PKENT/Geography-NationalGrid-1.6.tar.gz
