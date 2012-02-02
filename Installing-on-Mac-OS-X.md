@@ -15,6 +15,7 @@ Here are the steps I have taken recently to install FixMyStreet on Lion (with Ma
     cpanm Test::WWW::Mechanize --force
     # Okay, I found out all the above whilst running module-manage.pl but now hopefully we can just run it once to completion
     module-manage.pl setup
+    # The above in the Snow Leopard/homebrew setup threw up errors in various modules, but running "cpanm <module>" for each one (so not only using local mirror, and getting latest version) fixed each one of these.
     # After module-manage.pl setup finishes, trying to run the Catalyst dev server gives errors about the following modules that then need to be installed
     cpanm Error Cache::Memcached Regexp::Common XML::Simple FCGI Digest::SHA1 XML::RSS Statistics::Distributions Image::Size
     # Optional, stops error on dev server starting about falling back to different library 
