@@ -24,14 +24,16 @@ Here are the steps taken to get a local copy of FixMyStreet running on Mac OS X,
 
 ## 3. Setting up CSS and config:
 
-    # If you want, edit your ~/.gemrc file so that gems are installed in your homedir rather than in a systemwide gem directory. Then:
+    # If you want, edit your ~/.gemrc file so that gems are installed in your
+    # homedir rather than in a systemwide gem directory. Then:
     gem install compass
     bin/make-css
     # Oh, and this for the All Reports page
     bin/cron-wrapper update-all-reports
 
     cp conf/general.yml-example conf/general.yml
-    # Edit conf/general.yml, changing BASE_URL to 'http://localhost:3000/' and MAPIT_URL to 'http://localhost:3000/fakemapit/'
+    # Edit conf/general.yml, changing BASE_URL to 'http://localhost:3000/'
+    # and MAPIT_URL to 'http://localhost:3000/fakemapit/'
 
 ## 4. Running the development server
 
