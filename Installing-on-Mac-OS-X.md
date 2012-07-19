@@ -4,7 +4,7 @@ Here are the steps taken to get a local copy of FixMyStreet running on Mac OS X,
 
     mkdir FixMyStreet
     cd FixMyStreet
-    git clone https://github.com/mysociety/fixmystreet.git
+    git clone --recursive https://github.com/mysociety/fixmystreet.git
     cd fixmystreet
 
 ## 2 (if using MacPorts). Installing packages and Perl modules
