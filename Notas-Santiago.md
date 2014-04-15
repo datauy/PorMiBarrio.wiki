@@ -1,5 +1,4 @@
 # Desarrollo PMB
-## Santiago
 
 ### Bibliotecas agregadas
 
