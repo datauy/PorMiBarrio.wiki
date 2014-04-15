@@ -1,9 +1,14 @@
 ### Bibliotecas agregadas
 `Net::Facebook::Oauth2 (perllib\Net\Facebook)`
+
 `Net::OAuth::Simple (perllib\Net\OAuth)`
+
 `Net::Twitter::Lite (perllib\Net\Twitter)`
+
 `JSON::Any (perllib\JSON)`
+
 `Digest::HMAC (perllib\Digest)`
+
 
 ### Configuracion
 
