@@ -17,12 +17,11 @@
 
 Se agregó a general.yaml-example:
 
-# Social networking
-FACEBOOK_APP_ID: ''          
+`FACEBOOK_APP_ID: ''          
 FACEBOOK_APP_SECRET: ''
 
 TWITTER_KEY: ''
-TWITTER_SECRET: ''
+TWITTER_SECRET: ''´
 
 ### Base de datos
 
