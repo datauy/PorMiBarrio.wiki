@@ -13,17 +13,26 @@
 `Digest::HMAC (perllib/Digest)`
 
 
-### Configuracion
+### Configuración
 
-### BD
+Se agregó a general.yaml-example:
+
+# Social networking
+FACEBOOK_APP_ID: ''          
+FACEBOOK_APP_SECRET: ''
+
+TWITTER_KEY: ''
+TWITTER_SECRET: ''
+
+### Base de datos
 
 Script para regenerar el modelo de BD: `db/regen.db.sh`
 
 Esquema de datos de PMB:
 
-* `db/schema_pmb_0001-social_authentication.sql`: Contiene la tabla users_pbm con informacion adicional del usuario.
+* `db/schema_0031-add_social_sign_in_and_id_to_users.sql`: Modificación a la tabla `users` con información adicional del usuario (Facebook ID, Twitter ID, Identity Document, etc.).
 
-* se agregaron los token scope: `email_sign_in/social` (usado para confirmar el e-mail del usuario cuando se crea una cuenta usando Facebook/Twitter) y `problem/social` (usado para guardar los datos del usuario cuando se crea un problema y el usuario es nuevo)
+* se agregaron los token scope: `email_sign_in/social` (usado para confirmar el e-mail del usuario cuando se crea una cuenta usando Facebook/Twitter) y `problem/social` (usado para guardar los datos del usuario cuando se crea un problema y el usuario es nuevo) y `comment/social` (usado cuando se agrega un comentatio a un problema y el usuario es nuevo).
 
 ### Templates
 
