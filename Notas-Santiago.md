@@ -31,10 +31,10 @@ Script para regenerar el modelo de BD: `db/regen.db.sh`
 
 Esquema de datos de PMB:
 
-* `db/schema_0031-add_social_sign_in_and_id_to_users.sql`: Modificación a la tabla `users` con información adicional del usuario (Facebook ID, Twitter ID, Identity Document, etc.).
+* `db/schema_0031-add_social_sign_in_and_id_to_users.sql`: modificación a la tabla `users` con información adicional del usuario (Facebook ID, Twitter ID, Identity Document, etc.).
 
-* se agregaron los token scope: `email_sign_in/social` (usado para confirmar el e-mail del usuario cuando se crea una cuenta usando Facebook/Twitter) y `problem/social` (usado para guardar los datos del usuario cuando se crea un problema y el usuario es nuevo) y `comment/social` (usado cuando se agrega un comentatio a un problema y el usuario es nuevo).
+* se agregaron los token scope: `email_sign_in/social` (usado para confirmar el e-mail del usuario cuando se crea una cuenta usando Facebook/Twitter) y `problem/social` (usado para guardar los datos del usuario cuando se crea un problema y el usuario es nuevo) y `comment/social` (usado cuando se agrega un comentario a un problema y el usuario es nuevo).
 
 ### Templates
 
-* `/templates/web/pormibarrio/auth/social_signup.html`: Pagina usada para que el usuario confirme sus datos luego de iniciar sesion con Facebook/Twitter por primera vez.
+* `/templates/web/pormibarrio/auth/social_signup.html`: página usada para que el usuario confirme sus datos luego de iniciar sesion con Facebook/Twitter por primera vez.
