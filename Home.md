@@ -1,4 +1,4 @@
-## Welcome to the fixmystreet wiki!
+## Bienvenidos a la Wiki de Por Mi Barrio!
 
 * For more information about the project, see [fixmystreet.org](http://fixmystreet.org)
 
@@ -6,4 +6,4 @@
 
 ***
 
-We are [mySociety](http://www.mysociety.org) (coders and volunteers -- and you? :-) )
+We are [DATA](http://datauy.org) (coders and volunteers -- and you? :-) )
