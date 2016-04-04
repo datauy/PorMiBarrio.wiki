@@ -1,7 +1,7 @@
 Servicios en uso:
 Comentarios
 	GET
-	GetServiceRequestUpdates => 'servicerequestupdates.xml'
+	GetServiceRequestUpdates => 'servicerequestupdates.xml'  
 Nuevos reportes en SUR
 	GET
 	GetServiceRequestNew => 'newServiceRequestLogs.xml'
