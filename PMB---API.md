@@ -1,6 +1,7 @@
 API (servicios de PMB)
 
 **Servicio para obtener usuarios de la aplicación:**
+
 URL: /api/get_users
 
 Parámetros: 
